@@ -49,7 +49,7 @@ return(
 <h1 className="text-warning">{loading}</h1>
 <h1 className="text-success">{success}</h1>
 <h1 className="text-danger">{error}</h1>
-<form action="" onSubmit={signinfunction}>
+<form action="" onSubmit={loginfunction}>
 
 {/* email goes here */}
 <input type="email" required className="form-control" placeholder="✉️ Enter email" onChange={(e)=>setEmail(e.target.value)}/><br/>
