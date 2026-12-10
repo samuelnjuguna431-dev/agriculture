@@ -28,12 +28,12 @@ const handlesubmit= async (e)=>{
   formdata.append("username",username)
   formdata.append("email",email)
   formdata.append("phone",phone)
-  formdata.append("password",Password)
+  formdata.append("password",password)
   formdata.append("role","user")
 
 
   try {
-    const response = await axios.post("https://samuelmodcom.alwaysdata.net/signup",formdata)
+    const response = await axios.post("https://bullet.alwaysdata.net/signup",formdata)
     setSuccess(response.data.message)
     setLoading("")
   } catch (error) {
