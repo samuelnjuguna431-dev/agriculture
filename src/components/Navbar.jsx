@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 const Navbar = () => {
   return (
@@ -11,7 +12,7 @@ const Navbar = () => {
     <div className="collapse navbar-collapse" id="navbarNavAltMarkup">
       <div className="navbar-nav">
         <a className="btn btn-info m-2 active" aria-current="page" href="/">Get products</a>
-        <a className="btn btn-info m-2" href="/addproducts">Add products</a>
+        <Link className="btn btn-info m-2" to="/addproduct">Add products</Link>
         <a className="btn btn-info m-2" href="/signin">Sign In</a>
         <a className="btn btn-info m-2" href='/signup'>Sign Up</a>
         <a className="btn btn-info" href='/videos'>Videos</a>

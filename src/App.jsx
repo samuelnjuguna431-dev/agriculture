@@ -5,7 +5,7 @@ import Signup from './components/Signup';
 import Signin from './components/Signin';
 import Addproducts from './components/Addproducts';
 import Getproducts from './components/Getproducts';
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Footer from './components/Footer';
 import Navbar from './components/Navbar';
 import Videos from './components/Videos';
@@ -20,7 +20,7 @@ const App=()=>{
      <Route path='/' element={<Getproducts/>}/>
      <Route path="/signup" element={<Signup />} />
      <Route path="/signin" element={<Signin />} />
-     <Route path="/addproducts" element={<Addproducts />} />
+     <Route path="/addproduct" element={<Addproducts />} />
      <Route path="/makepayments" element={<Makepayments />} />
      <Route path="/videos" element={<Videos />} />
 
