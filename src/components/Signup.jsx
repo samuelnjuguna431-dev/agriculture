@@ -33,7 +33,7 @@ const handlesubmit= async (e)=>{
 
 
   try {
-    const response = await axios.post("https://bullet.alwaysdata.net/login",formdata)
+    const response = await axios.post("https://bullet.alwaysdata.net/register",formdata)
     setSuccess(response.data.message)
     setLoading("")
   } catch (error) {
