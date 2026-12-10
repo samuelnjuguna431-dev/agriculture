@@ -4,8 +4,8 @@ import {useNavigate} from "react-router-dom"
 
 const Signin =()=>{
 // declare your state here
-const[email,setEmail]=useState("mike@gmail.com")
-const[password,setPassword]=useState("1234")
+const[email,setEmail]=useState("sam@gmail.com")
+const[password,setPassword]=useState("12345")
 let navigate =useNavigate()
 // declare the three states for posting data
 const[loading,setLoading]=useState("")

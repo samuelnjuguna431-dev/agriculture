@@ -5,10 +5,10 @@ import React from 'react'
 
 const Signup = () => {
   // declare your states here 
-  const [username, setUsername]=useState("Mike")
-  const [email, setEmail]=useState("mike@gmail.com")
-  const [password, setPassword]=useState(1234)
-  const [phone, setPhone]=useState("0712345678")
+  const [username, setUsername]=useState("Samuel")
+  const [email, setEmail]=useState("sam@gmail.com")
+  const [password, setPassword]=useState("12345")
+  const [phone, setPhone]=useState("07234567890")
 
   // declare three states for posting data 
   const [loading,setLoading]=useState("")
@@ -29,7 +29,7 @@ const handlesubmit= async (e)=>{
   formdata.append("email",email)
   formdata.append("phone",phone)
   formdata.append("password",password)
-  formdata.append("role","user")
+  formdata.append("role","admin")
 
 
   try {
