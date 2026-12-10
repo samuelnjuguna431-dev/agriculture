@@ -13,7 +13,7 @@ const[success,setSuccess]=useState("")
 const[error,setError]=useState("")
 
 // function to signin
-const signinfunction=async(e)=>{
+const loginfunction=async(e)=>{
 e.preventDefault()
 setLoading("please wait...")
 // create digital envelope
