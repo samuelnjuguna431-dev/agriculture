@@ -89,8 +89,8 @@ return(
   </div>
 </div>
 {visibleProducts.map(singleproduct=>(
-  <div className="col-md-3 mb-2">
-  <div className="card shadow">
+  <div className="col-md-3 mb-2" key={singleproduct.product_id}>
+  <div className="card shadow" >
     <img src={imagepath + singleproduct.product_photo} alt="" height={500} />
     <div className="card-body">
       <h4>{singleproduct.product_name}</h4>
