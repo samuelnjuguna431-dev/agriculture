@@ -7,7 +7,7 @@ const Addproduct = () =>{
 // declare your states here
 const [productname, setProductName] = useState("")
 const [description, setDescription] = useState("")
-const [productcategory, setProductCategory] = useState("")
+const [category, setCategory] = useState("")
 const [price, setProductCost] = useState("")
 const [farmlocation, setFarmLocation]= useState("")
 const [quantity,setQuantity]= useState("")
@@ -27,7 +27,7 @@ setLoading("Please wait...")
 const envelope = new FormData()
 envelope.append("product_name", productname)
 envelope.append("description", description)
-envelope.append("category", productcategory)
+envelope.append("category", category)
 envelope.append("price", price)
 envelope.append("farm_location", farmlocation)
 envelope.append("quantity", quantity)
@@ -60,7 +60,7 @@ return(
 <form action="" onSubmit={addproductfunction}>
 <input type="text" required className="form-control" placeholder="Enter Product Name" onChange={(e)=>setProductName(e.target.value)}/> <br />
 <textarea name="" required id="" className="form-control" placeholder="Describe your product" onChange={(e)=>setDescription(e.target.value)}></textarea><br />
-<input type="text" required className="form-control" placeholder="Enter Product Category" onChange={(e)=>setProductCategory(e.target.value)}/><br />
+<input type="text" required className="form-control" placeholder="Enter Product Category" onChange={(e)=>setCategory(e.target.value)}/><br />
 <input type="text" required className="form-control" placeholder="Enter product cost" onChange={(e)=>setProductCost(e.target.value)}/><br />
 <input type="text" required className="form-control" placeholder="Enter farm location" onChange={(e)=>setFarmLocation(e.target.value)}/><br />
 <input type="text" required className="form-control" placeholder="Enter quantity" onChange={(e)=>setQuantity(e.target.value)}/><br />
