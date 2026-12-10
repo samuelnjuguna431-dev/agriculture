@@ -11,11 +11,11 @@ const Navbar = () => {
     </button>
     <div className="collapse navbar-collapse" id="navbarNavAltMarkup">
       <div className="navbar-nav">
-        <a className="btn btn-info m-2 active" aria-current="page" href="/">Get products</a>
+        <Link className="btn btn-info m-2 active" aria-current="page" to="/">Get products</Link>
         <Link className="btn btn-info m-2" to="/addproduct">Add products</Link>
-        <a className="btn btn-info m-2" href="/signin">Sign In</a>
-        <a className="btn btn-info m-2" href='/signup'>Sign Up</a>
-        <a className="btn btn-info" href='/videos'>Videos</a>
+        <Link className="btn btn-info m-2" to="/signin">Sign In</Link>
+        <Link className="btn btn-info m-2" to="/signup">Sign Up</Link>
+        <Link className="btn btn-info" to="/videos">Videos</Link>
       </div>
     </div>
   </div>
