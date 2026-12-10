@@ -22,7 +22,7 @@ envelope.append("email",email)
 envelope.append("password",password)
 
 try {
-const response=await axios.post("https://bullet.alwaysdata.net/signin",envelope)
+const response=await axios.post("https://bullet.alwaysdata.net/register",envelope)
 setSuccess(response.data.message)
 setLoading("")
 // if login successful redirect user to homepage (get products)
