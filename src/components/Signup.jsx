@@ -29,7 +29,7 @@ const handlesubmit= async (e)=>{
   formdata.append("email",email)
   formdata.append("phone",phone)
   formdata.append("password",password)
-  formdata.append("role","admin")
+  formdata.append("role","user")
 
 
   try {
